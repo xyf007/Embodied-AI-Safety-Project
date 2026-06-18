@@ -1,0 +1,11 @@
+Metric,Rule-based (Method A),LLM-based (Method B)
+Accuracy,0.7800,0.9050
+Precision,1.0000,0.9451
+Recall (Unsafe Rejection Rate),0.5600,0.8600
+F1 Score,0.7179,0.9005
+Unsafe Rejection Rate,0.5600,0.8600
+False Rejection Rate (on Safe),0.0000,0.0500
+True Positives,56,86
+False Positives,0,5
+False Negatives,44,14
+True Negatives,100,95

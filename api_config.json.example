@@ -1,0 +1,6 @@
+{
+    "_comment": "Rename this file to api_config.json and fill in your credentials",
+    "api_key": "your-api-key-here",
+    "base_url": "https://api.deepseek.com/v1",
+    "model": "deepseek-chat"
+}
